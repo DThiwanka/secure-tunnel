@@ -5,7 +5,7 @@
   "description": "Express server example for Secure Tunnel",
   "main": "server.ts",
   "scripts": {
-    "start": "node init && ts-node server.ts"
+    "start": "ts-node server.ts"
   },
   "dependencies": {
     "express": "^4.19.2",

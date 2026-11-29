@@ -4,7 +4,7 @@
   "private": true,
   "description": "Transparent application-layer API gateway tunnel for Express and Node.js clients",
   "scripts": {
-    "build": "node init && pnpm --recursive --filter \"@secure-tunnel/*\" run build",
+    "build": "pnpm --recursive --filter \"@secure-tunnel/*\" run build",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
