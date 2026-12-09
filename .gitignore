@@ -97,4 +97,8 @@ docs/api/
 .cache/
 tmp/
 temp/
-config.bat
+
+.env
+.env.local
+.env.production
+.env.development
